@@ -1,0 +1,1 @@
+{"profile": "smoke", "backend": "sumo", "seeds": 2, "episodes": 4, "eval_eps": 1, "rob_eps": 1, "ga_pop": 4, "ga_gens": 2, "horizon": 600, "hmm_eps": 6, "hmm_test": 1, "val_eps": 1, "nval": 1, "eval_every": 2}

@@ -1,0 +1,1 @@
+{"profile": "validate", "backend": "sumo", "seeds": 5, "episodes": 100, "eval_eps": 5, "rob_eps": 3, "ga_pop": 8, "ga_gens": 4, "horizon": 3600, "hmm_eps": 12, "hmm_test": 2, "val_eps": 2, "nval": 1, "eval_every": 10}

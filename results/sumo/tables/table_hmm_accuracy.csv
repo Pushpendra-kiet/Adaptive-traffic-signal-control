@@ -1,0 +1,5 @@
+Estimator,Accuracy,Macro-F1
+"HMM forward filter (online, used by controller)",0.4097222222222222,0.3706264422965466
+HMM smoother (offline upper bound),0.4038888888888889,0.3676283356080923
+Per-step max-likelihood (no temporal model),0.4282638888888889,0.3960516820333419
+Always predict most frequent state,0.5066666666666667,

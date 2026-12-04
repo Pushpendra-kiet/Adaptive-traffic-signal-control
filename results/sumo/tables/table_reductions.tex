@@ -1,0 +1,19 @@
+\begin{table*}[htbp]
+\centering\small
+\caption{Relative reduction in average waiting time with 95\% confidence interval (seeds are the unit of analysis).}
+\label{tab:red}
+\begin{tabular}{lccccc}
+\toprule
+Controller & Scenario & Red. vs Fixed-time (\%) & Red. vs Max-pressure (\%) & Red. vs DQN (\%) & Red. vs PES-HMM-DL (\%) \\
+\midrule
+DQN + frame stack & Moderate & 0.9 [-0.1, 1.9] & 47.7 [47.2, 48.2] & 13.2 [7.3, 19.0] & 10.9 [8.3, 13.5] \\
+DQN + frame stack & Peak & 0.3 [-1.6, 2.2] & 56.4 [55.5, 57.2] & 4.2 [2.4, 6.0] & 3.8 [1.9, 5.6] \\
+DQN + frame stack & Emergency & 1.1 [-2.0, 4.3] & 45.0 [43.3, 46.8] & 15.7 [9.9, 21.5] & 10.7 [6.9, 14.5] \\
+DQN + frame stack & Surge (unseen) & 2.4 [1.4, 3.4] & 57.4 [57.0, 57.9] & 4.3 [0.7, 7.9] & 3.6 [0.9, 6.3] \\
+RS-DQN (proposed) & Moderate & -2.3 [-5.4, 0.9] & 46.0 [44.4, 47.7] & 10.4 [4.6, 16.2] & 8.1 [4.8, 11.3] \\
+RS-DQN (proposed) & Peak & -0.4 [-2.6, 1.8] & 56.1 [55.1, 57.0] & 3.5 [1.4, 5.6] & 3.1 [1.0, 5.2] \\
+RS-DQN (proposed) & Emergency & -1.1 [-4.0, 1.7] & 43.8 [42.2, 45.4] & 13.8 [8.0, 19.5] & 8.7 [5.0, 12.4] \\
+RS-DQN (proposed) & Surge (unseen) & 1.0 [-1.0, 2.9] & 56.8 [55.9, 57.6] & 2.9 [-0.8, 6.5] & 2.1 [-0.7, 5.0] \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,22 @@
+<nodes>
+  <node id="J0" x="0.0" y="-0.0" type="traffic_light"/>
+  <node id="J1" x="300.0" y="-0.0" type="traffic_light"/>
+  <node id="J2" x="0.0" y="-300.0" type="traffic_light"/>
+  <node id="J3" x="300.0" y="-300.0" type="traffic_light"/>
+  <node id="B0" x="0.0" y="300.0" type="dead_end"/>
+  <node id="X_0_1" x="-300.0" y="0.0" type="dead_end"/>
+  <node id="X_0_2" x="0.0" y="300.0" type="dead_end"/>
+  <node id="B3" x="-300.0" y="-0.0" type="dead_end"/>
+  <node id="B4" x="300.0" y="300.0" type="dead_end"/>
+  <node id="B5" x="600.0" y="-0.0" type="dead_end"/>
+  <node id="X_1_2" x="300.0" y="300.0" type="dead_end"/>
+  <node id="X_1_3" x="600.0" y="0.0" type="dead_end"/>
+  <node id="X_2_0" x="0.0" y="-600.0" type="dead_end"/>
+  <node id="X_2_1" x="-300.0" y="-300.0" type="dead_end"/>
+  <node id="B10" x="0.0" y="-600.0" type="dead_end"/>
+  <node id="B11" x="-300.0" y="-300.0" type="dead_end"/>
+  <node id="X_3_0" x="300.0" y="-600.0" type="dead_end"/>
+  <node id="B13" x="600.0" y="-300.0" type="dead_end"/>
+  <node id="B14" x="300.0" y="-600.0" type="dead_end"/>
+  <node id="X_3_3" x="600.0" y="-300.0" type="dead_end"/>
+</nodes>

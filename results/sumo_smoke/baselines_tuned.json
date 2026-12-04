@@ -1,0 +1,98 @@
+{
+ "fixed": {
+  "params": {
+   "steps": 1
+  },
+  "val_wait": 22.46967546240712,
+  "default_params": {
+   "steps": 3
+  },
+  "default_val_wait": 59.874345509109105,
+  "history": [
+   {
+    "gen": 0,
+    "best": 59.874345509109105,
+    "mean": 72.84402805981341,
+    "params": {
+     "steps": 3
+    }
+   },
+   {
+    "gen": 1,
+    "best": 22.46967546240712,
+    "mean": 53.54900607919627,
+    "params": {
+     "steps": 1
+    }
+   }
+  ]
+ },
+ "actuated": {
+  "params": {
+   "min_steps": 2,
+   "max_steps": 6,
+   "hyst": 1.5
+  },
+  "val_wait": 42.348534486854575,
+  "default_params": {
+   "min_steps": 2,
+   "max_steps": 6,
+   "hyst": 1.5
+  },
+  "default_val_wait": 42.348534486854575,
+  "history": [
+   {
+    "gen": 0,
+    "best": 42.348534486854575,
+    "mean": 50.510476580830186,
+    "params": {
+     "min_steps": 2,
+     "max_steps": 6,
+     "hyst": 1.5
+    }
+   },
+   {
+    "gen": 1,
+    "best": 42.348534486854575,
+    "mean": 43.473028758973086,
+    "params": {
+     "min_steps": 2,
+     "max_steps": 6,
+     "hyst": 1.5
+    }
+   }
+  ]
+ },
+ "max_pressure": {
+  "params": {
+   "min_steps": 2,
+   "margin": 1.0
+  },
+  "val_wait": 46.41452170039921,
+  "default_params": {
+   "min_steps": 2,
+   "margin": 1.0
+  },
+  "default_val_wait": 46.41452170039921,
+  "history": [
+   {
+    "gen": 0,
+    "best": 46.41452170039921,
+    "mean": 54.08386980622773,
+    "params": {
+     "min_steps": 2,
+     "margin": 1.0
+    }
+   },
+   {
+    "gen": 1,
+    "best": 46.41452170039921,
+    "mean": 49.84692038590088,
+    "params": {
+     "min_steps": 2,
+     "margin": 1.0
+    }
+   }
+  ]
+ }
+}

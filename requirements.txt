@@ -1,0 +1,5 @@
+numpy
+scipy
+pandas
+matplotlib
+# SUMO study only (see README_SUMO.md):  pip install eclipse-sumo traci libsumo

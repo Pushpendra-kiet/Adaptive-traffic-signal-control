@@ -1,0 +1,152 @@
+{
+ "fixed": {
+  "params": {
+   "steps": 1
+  },
+  "val_wait": 38.709711605670215,
+  "default_params": {
+   "steps": 3
+  },
+  "default_val_wait": 136.63075915232417,
+  "history": [
+   {
+    "gen": 0,
+    "best": 38.709711605670215,
+    "mean": 121.77374998492314,
+    "params": {
+     "steps": 1
+    }
+   },
+   {
+    "gen": 1,
+    "best": 38.709711605670215,
+    "mean": 50.94984254900196,
+    "params": {
+     "steps": 1
+    }
+   },
+   {
+    "gen": 2,
+    "best": 38.709711605670215,
+    "mean": 44.20551497031954,
+    "params": {
+     "steps": 1
+    }
+   },
+   {
+    "gen": 3,
+    "best": 38.709711605670215,
+    "mean": 38.709711605670215,
+    "params": {
+     "steps": 1
+    }
+   }
+  ]
+ },
+ "actuated": {
+  "params": {
+   "min_steps": 1,
+   "max_steps": 3,
+   "hyst": 0.08263817764264547
+  },
+  "val_wait": 66.14965299764587,
+  "default_params": {
+   "min_steps": 2,
+   "max_steps": 6,
+   "hyst": 1.5
+  },
+  "default_val_wait": 90.99537535954097,
+  "history": [
+   {
+    "gen": 0,
+    "best": 84.42376292215943,
+    "mean": 119.84027492899611,
+    "params": {
+     "min_steps": 2,
+     "max_steps": 3,
+     "hyst": 0.08263817764264547
+    }
+   },
+   {
+    "gen": 1,
+    "best": 84.42376292215943,
+    "mean": 94.09448174022606,
+    "params": {
+     "min_steps": 2,
+     "max_steps": 3,
+     "hyst": 0.08263817764264547
+    }
+   },
+   {
+    "gen": 2,
+    "best": 66.14965299764587,
+    "mean": 89.65271910236766,
+    "params": {
+     "min_steps": 1,
+     "max_steps": 3,
+     "hyst": 0.08263817764264547
+    }
+   },
+   {
+    "gen": 3,
+    "best": 66.14965299764587,
+    "mean": 69.05443951467524,
+    "params": {
+     "min_steps": 1,
+     "max_steps": 3,
+     "hyst": 0.08263817764264547
+    }
+   }
+  ]
+ },
+ "max_pressure": {
+  "params": {
+   "min_steps": 1,
+   "margin": 0.36279553329239267
+  },
+  "val_wait": 70.37811874780994,
+  "default_params": {
+   "min_steps": 2,
+   "margin": 1.0
+  },
+  "default_val_wait": 91.43489539375899,
+  "history": [
+   {
+    "gen": 0,
+    "best": 91.43489539375899,
+    "mean": 113.88204847039626,
+    "params": {
+     "min_steps": 2,
+     "margin": 1.0
+    }
+   },
+   {
+    "gen": 1,
+    "best": 91.43489539375899,
+    "mean": 106.27150456874807,
+    "params": {
+     "min_steps": 2,
+     "margin": 1.0
+    }
+   },
+   {
+    "gen": 2,
+    "best": 77.27439459783633,
+    "mean": 89.01782824210164,
+    "params": {
+     "min_steps": 1,
+     "margin": 1.0
+    }
+   },
+   {
+    "gen": 3,
+    "best": 70.37811874780994,
+    "mean": 79.88529945922048,
+    "params": {
+     "min_steps": 1,
+     "margin": 0.36279553329239267
+    }
+   }
+  ]
+ }
+}

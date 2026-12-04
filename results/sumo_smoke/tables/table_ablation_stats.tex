@@ -1,0 +1,36 @@
+\begin{table*}[htbp]
+\centering\small
+\caption{Component comparisons: reduction in waiting time of the second variant relative to the first, Welch 95\% CI, Welch $p$ and Holm-adjusted $p$ within each scenario family (unit = trained agent).}
+\label{tab:abl}
+\begin{tabular}{lccccccc}
+\toprule
+Scenario & Comparison & Reduction (\%) & CI low & CI high & p & p (Holm) & Cohen d \\
+\midrule
+peak & History (frame stack) vs plain DQN & -35.61 & -281.95 & 210.73 & 0.59 & 1.00 & -0.64 \\
+peak & Frame stack vs previous work (PES-HMM-DL) & 15.56 & -144.24 & 175.36 & 0.68 & 1.00 & 0.49 \\
+peak & PROPOSED RS-DQN vs frame stack & -22.94 & -247.16 & 201.28 & 0.60 & 1.00 & -0.66 \\
+peak & PROPOSED RS-DQN vs previous work (PES-HMM-DL) & -3.81 & -103.80 & 96.18 & 0.88 & 1.00 & -0.18 \\
+peak & PROPOSED RS-DQN vs plain DQN & -66.72 & -305.34 & 171.90 & 0.28 & 1.00 & -1.60 \\
+moderate & History (frame stack) vs plain DQN & -46.87 & -279.73 & 186.00 & 0.47 & 1.00 & -0.89 \\
+moderate & Frame stack vs previous work (PES-HMM-DL) & 12.12 & -172.63 & 196.88 & 0.66 & 1.00 & 0.57 \\
+moderate & PROPOSED RS-DQN vs frame stack & -13.40 & -184.38 & 157.58 & 0.67 & 1.00 & -0.53 \\
+moderate & PROPOSED RS-DQN vs previous work (PES-HMM-DL) & 0.34 & -52.21 & 52.90 & 0.98 & 1.00 & 0.03 \\
+moderate & PROPOSED RS-DQN vs plain DQN & -66.55 & -402.14 & 269.03 & 0.32 & 1.00 & -1.55 \\
+emergency & History (frame stack) vs plain DQN & -55.36 & -414.08 & 303.36 & 0.52 & 1.00 & -0.80 \\
+emergency & Frame stack vs previous work (PES-HMM-DL) & 11.19 & -408.68 & 431.06 & 0.79 & 1.00 & 0.33 \\
+emergency & PROPOSED RS-DQN vs frame stack & -26.72 & -502.44 & 449.00 & 0.61 & 1.00 & -0.71 \\
+emergency & PROPOSED RS-DQN vs previous work (PES-HMM-DL) & -12.54 & -22.79 & -2.29 & 0.04 & 0.18 & -6.17 \\
+emergency & PROPOSED RS-DQN vs plain DQN & -96.87 & -554.41 & 360.66 & 0.23 & 0.91 & -2.65 \\
+surge & History (frame stack) vs plain DQN & -22.39 & -272.43 & 227.66 & 0.74 & 1.00 & -0.39 \\
+surge & Frame stack vs previous work (PES-HMM-DL) & 20.49 & -266.30 & 307.28 & 0.57 & 1.00 & 0.78 \\
+surge & PROPOSED RS-DQN vs frame stack & -36.13 & -424.57 & 352.31 & 0.46 & 1.00 & -1.11 \\
+surge & PROPOSED RS-DQN vs previous work (PES-HMM-DL) & -8.24 & -36.98 & 20.50 & 0.30 & 1.00 & -1.45 \\
+surge & PROPOSED RS-DQN vs plain DQN & -66.61 & -575.36 & 442.14 & 0.36 & 1.00 & -1.57 \\
+Pooled (rel. wait) & History (frame stack) vs plain DQN & -40.21 & -292.81 & 212.39 & 0.56 & 1.00 & -0.69 \\
+Pooled (rel. wait) & Frame stack vs previous work (PES-HMM-DL) & 14.64 & -249.79 & 279.06 & 0.68 & 1.00 & 0.54 \\
+Pooled (rel. wait) & PROPOSED RS-DQN vs frame stack & -24.18 & -408.68 & 360.33 & 0.58 & 1.00 & -0.79 \\
+Pooled (rel. wait) & PROPOSED RS-DQN vs previous work (PES-HMM-DL) & -6.00 & -74.49 & 62.49 & 0.53 & 1.00 & -0.88 \\
+Pooled (rel. wait) & PROPOSED RS-DQN vs plain DQN & -74.11 & -563.03 & 414.80 & 0.31 & 1.00 & -1.89 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,18 @@
+\begin{table*}[htbp]
+\centering\small
+\caption{Secondary metrics. Peak-scenario columns use the peak scenario only; the others average the five training scenarios. QSI is the queue coefficient of variation (lower is smoother).}
+\label{tab:sec}
+\begin{tabular}{lcccccc}
+\toprule
+Controller & Throughput peak (veh/h) & Mean queue peak (veh/approach) & QSI peak & Green utilisation (\%) & Stops/veh & Spill-back (\% of green s) \\
+\midrule
+Fixed-time (GA-tuned) & 3412.80 & 3.26 & 0.30 & 43.85 & NaN & 0.00 \\
+Actuated (GA-tuned) & 3356.80 & 6.88 & 0.46 & 42.10 & NaN & 0.01 \\
+Max-pressure (GA-tuned) & 3342.80 & 7.38 & 0.47 & 41.77 & NaN & 0.03 \\
+DQN & 3428.32 & 3.38 & 0.30 & 42.56 & NaN & 0.01 \\
+DQN + frame stack & 3424.64 & 3.24 & 0.30 & 43.57 & NaN & 0.00 \\
+PES-HMM-DL (previous work) & 3417.80 & 3.36 & 0.29 & 42.63 & NaN & 0.00 \\
+RS-DQN (proposed) & 3426.56 & 3.26 & 0.30 & 43.44 & NaN & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table*}
